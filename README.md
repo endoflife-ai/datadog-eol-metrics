@@ -162,6 +162,18 @@ count, and check **Plan & Usage -> Usage** after the first run.
   Datadog, open **Monitors -> New Monitor -> Import from JSON** and paste the
   object under the file's `definition` key.
 
+## Score change on November 30, 2026
+
+The attack surface part of the EOL Risk Score now follows the published rule
+(https://endoflife.ai/risk-score) for every product: operating systems,
+runtimes, databases and the products on endoflife.ais edge device list score
+30 points for it. More products now reach 76 or above, so the critical-risk
+monitors can alert for a product that was High the day before; SQL Server and
+.NET Framework are examples. No threshold in these templates changed. Node.js
+moved the other way and lost 10 points, because its CISA KEV entry is filed
+under a component it bundles. The exporter needs no update: it reads the same
+scores file as before.
+
 ## Data collection
 
 The exporter downloads endoflife.ai's public scores file (and, when
