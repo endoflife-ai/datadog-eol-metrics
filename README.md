@@ -166,7 +166,7 @@ count, and check **Plan & Usage -> Usage** after the first run.
 
 The attack surface part of the EOL Risk Score now follows the published rule
 (https://endoflife.ai/risk-score) for every product: operating systems,
-runtimes, databases and the products on endoflife.ais edge device list score
+runtimes, databases and the products on the endoflife.ai edge device list score
 30 points for it. More products now reach 76 or above, so the critical-risk
 monitors can alert for a product that was High the day before; SQL Server and
 .NET Framework are examples. No threshold in these templates changed. Node.js
